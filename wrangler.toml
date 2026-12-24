@@ -1,4 +1,5 @@
 name = "tochka-opory"
+main = "src/worker.ts"
 compatibility_date = "2026-12-01"
 
 [assets]
