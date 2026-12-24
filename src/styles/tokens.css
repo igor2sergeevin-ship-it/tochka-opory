@@ -1,0 +1,197 @@
+/* =====================================================
+   DESIGN TOKENS — Точка Опоры
+   Dark default: «Спокойный фокус»
+   Light mode:   «Дневной режим»
+   Festive mode: [data-newyear="true"]
+   ===================================================== */
+
+:root {
+  /* Core palette — Dark («Спокойный фокус») */
+  --bg: #0e1110;
+  --bg-subtle: #121614;
+  --bg-grid: rgba(234, 236, 233, 0.05);
+  --surface: #161b19;
+  --surface-elev: #1c2320;
+  --surface-hover: #212a26;
+  --surface-glass: rgba(14, 17, 16, 0.82);
+
+  --text: #eaece9;
+  --text-soft: #cfd4d0;
+  --muted: #939d97;
+  --faint: #67726c;
+
+  --accent: #34d399;
+  --accent-strong: #10b981;
+  --accent-ink: #0b1411;
+  --accent-soft: rgba(52, 211, 153, 0.11);
+  --accent-soft-2: rgba(52, 211, 153, 0.06);
+
+  --border: rgba(234, 236, 233, 0.085);
+  --border-strong: rgba(234, 236, 233, 0.14);
+  --border-active: rgba(52, 211, 153, 0.28);
+  --border-glow: rgba(52, 211, 153, 0.18);
+
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.12);
+  --warning: #fbbf24;
+  --warning-soft: rgba(251, 191, 36, 0.12);
+
+  --card-gradient: linear-gradient(180deg, rgba(255, 255, 255, 0.025) 0%, rgba(255, 255, 255, 0) 48%);
+  --card-glow: radial-gradient(520px circle at 20% 0%, rgba(52, 211, 153, 0.065), transparent 62%);
+  --ai-glow: radial-gradient(720px circle at 50% -10%, rgba(52, 211, 153, 0.095), transparent 58%);
+  --hero-ambient: radial-gradient(640px 380px at 78% 12%, rgba(52, 211, 153, 0.09), transparent 68%),
+    radial-gradient(460px 320px at 14% 25%, rgba(16, 185, 129, 0.055), transparent 70%);
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.26);
+  --shadow: 0 12px 32px rgba(0, 0, 0, 0.34);
+  --shadow-lg: 0 22px 54px rgba(0, 0, 0, 0.48);
+
+  --overlay: rgba(5, 8, 7, 0.68);
+
+  /* Typography */
+  --font-sans: 'Onest', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing & Radii */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --container-max: 1200px;
+  --header-h: 70px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 160ms;
+  --t-base: 220ms;
+
+  /* Subject Badges — Dark (muted, balanced) */
+  --subj-math-bg: rgba(52, 211, 153, 0.12);
+  --subj-math-fg: #5de0b0;
+  --subj-math-bd: rgba(52, 211, 153, 0.22);
+
+  --subj-phys-bg: rgba(125, 169, 214, 0.12);
+  --subj-phys-fg: #93bce8;
+  --subj-phys-bd: rgba(125, 169, 214, 0.22);
+
+  --subj-chem-bg: rgba(217, 160, 84, 0.12);
+  --subj-chem-fg: #e6b873;
+  --subj-chem-bd: rgba(217, 160, 84, 0.24);
+
+  --subj-cs-bg: rgba(107, 142, 120, 0.16);
+  --subj-cs-fg: #a3c6b0;
+  --subj-cs-bd: rgba(107, 142, 120, 0.28);
+
+  --subj-eng-bg: rgba(77, 182, 172, 0.12);
+  --subj-eng-fg: #70cfc5;
+  --subj-eng-bd: rgba(77, 182, 172, 0.24);
+
+  --subj-rus-bg: rgba(154, 158, 122, 0.14);
+  --subj-rus-fg: #c6cb9f;
+  --subj-rus-bd: rgba(154, 158, 122, 0.26);
+
+  /* Festive optional tokens (subtle until enabled) */
+  --ny-gold: #e0b968;
+  --ny-gold-soft: rgba(224, 185, 104, 0.13);
+  --ny-berry: #d6686e;
+  --ny-pine: #2d6a4f;
+}
+
+/* =====================================================
+   Light Theme — «Дневной режим»
+   ===================================================== */
+[data-theme='light'] {
+  --bg: #f7f6f2;
+  --bg-subtle: #efeee8;
+  --bg-grid: rgba(27, 67, 50, 0.055);
+  --surface: #ffffff;
+  --surface-elev: #f2f1eb;
+  --surface-hover: #eae8e0;
+  --surface-glass: rgba(247, 246, 242, 0.86);
+
+  --text: #18231e;
+  --text-soft: #2e3d36;
+  --muted: #5b6861;
+  --faint: #84908a;
+
+  --accent: #1b4332;
+  --accent-strong: #143326;
+  --accent-ink: #f7f6f2;
+  --accent-soft: rgba(27, 67, 50, 0.09);
+  --accent-soft-2: rgba(27, 67, 50, 0.045);
+
+  --border: rgba(27, 67, 50, 0.11);
+  --border-strong: rgba(27, 67, 50, 0.2);
+  --border-active: rgba(27, 67, 50, 0.34);
+  --border-glow: rgba(27, 67, 50, 0.14);
+
+  --danger: #b91c1c;
+  --danger-soft: rgba(185, 28, 28, 0.09);
+  --warning: #92400e;
+  --warning-soft: rgba(180, 83, 9, 0.1);
+
+  --card-gradient: linear-gradient(180deg, rgba(255, 255, 255, 0.9) 0%, rgba(255, 255, 255, 0.6) 100%);
+  --card-glow: radial-gradient(480px circle at 20% 0%, rgba(27, 67, 50, 0.045), transparent 60%);
+  --ai-glow: radial-gradient(720px circle at 50% -10%, rgba(27, 67, 50, 0.065), transparent 58%);
+  --hero-ambient: radial-gradient(640px 380px at 80% 10%, rgba(27, 67, 50, 0.06), transparent 68%),
+    radial-gradient(460px 320px at 15% 24%, rgba(64, 145, 108, 0.06), transparent 70%);
+
+  --shadow-sm: 0 2px 6px rgba(27, 67, 50, 0.05);
+  --shadow: 0 8px 24px rgba(27, 67, 50, 0.075), 0 1px 2px rgba(27, 67, 50, 0.04);
+  --shadow-lg: 0 20px 46px rgba(27, 67, 50, 0.13);
+
+  --overlay: rgba(24, 35, 30, 0.44);
+
+  /* Subject Badges — Light */
+  --subj-math-bg: #e6f4ee;
+  --subj-math-fg: #1b4332;
+  --subj-math-bd: #bfe0d1;
+
+  --subj-phys-bg: #ebf2f9;
+  --subj-phys-fg: #2b547e;
+  --subj-phys-bd: #c6daee;
+
+  --subj-chem-bg: #faf2e6;
+  --subj-chem-fg: #7f5419;
+  --subj-chem-bd: #e8d2ae;
+
+  --subj-cs-bg: #ebf1ed;
+  --subj-cs-fg: #344f3f;
+  --subj-cs-bd: #c5d4cb;
+
+  --subj-eng-bg: #e6f4f2;
+  --subj-eng-fg: #1c625b;
+  --subj-eng-bd: #b7dfd9;
+
+  --subj-rus-bg: #f1f2ea;
+  --subj-rus-fg: #515636;
+  --subj-rus-bd: #d5d9be;
+
+  --ny-gold: #a97b24;
+  --ny-gold-soft: rgba(169, 123, 36, 0.12);
+  --ny-berry: #a83c43;
+}
+
+/* =====================================================
+   New Year Festive Theme Overlay
+   Subtle warm gold + pine accents while keeping calmness
+   ===================================================== */
+[data-newyear='true'] {
+  --bg-grid: rgba(224, 185, 104, 0.06);
+  --border-active: rgba(224, 185, 104, 0.34);
+  --card-glow: radial-gradient(500px circle at 22% 0%, rgba(224, 185, 104, 0.085), transparent 58%),
+    radial-gradient(400px circle at 86% 100%, rgba(52, 211, 153, 0.06), transparent 62%);
+  --ai-glow: radial-gradient(700px circle at 50% -10%, rgba(224, 185, 104, 0.1), transparent 55%),
+    radial-gradient(500px circle at 88% 10%, rgba(52, 211, 153, 0.08), transparent 60%);
+  --hero-ambient: radial-gradient(640px 380px at 78% 10%, rgba(224, 185, 104, 0.11), transparent 66%),
+    radial-gradient(480px 320px at 14% 28%, rgba(52, 211, 153, 0.08), transparent 70%);
+}
+
+[data-theme='light'][data-newyear='true'] {
+  --bg: #f8f5ef;
+  --bg-grid: rgba(169, 123, 36, 0.06);
+  --border-active: rgba(169, 123, 36, 0.38);
+  --card-glow: radial-gradient(460px circle at 22% 0%, rgba(169, 123, 36, 0.08), transparent 58%);
+  --hero-ambient: radial-gradient(640px 380px at 78% 10%, rgba(169, 123, 36, 0.09), transparent 66%),
+    radial-gradient(460px 320px at 16% 24%, rgba(27, 67, 50, 0.07), transparent 70%);
+}

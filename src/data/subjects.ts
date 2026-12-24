@@ -1,0 +1,130 @@
+import type { SubjectInfo, SubjectName } from '../types';
+
+export const SUBJECTS: SubjectInfo[] = [
+  {
+    key: 'math',
+    name: 'Математика',
+    badgeClass: 'subj-math',
+    shortDesc: 'Алгебра, геометрия, функции, производные и подготовка к экзаменам.',
+    formulaPreview: 'x = (-b ± √(b² - 4ac)) / 2a',
+    grades: '9–11 кл.',
+    topics: ['Квадратные уравнения', 'Прогрессии', 'Тригонометрия', 'Производная', 'Стереометрия'],
+    tutorsCount: 2,
+    priceFrom: 4000,
+    sampleQuestion: 'Реши уравнение 2x² − 7x + 3 = 0 через дискриминант.',
+    sampleSteps: [
+      { num: '01', text: 'Коэффициенты: a = 2, b = −7, c = 3.' },
+      { num: '02', text: 'D = (−7)² − 4·2·3 = 49 − 24 = 25 (√D = 5).' },
+      { num: '03', text: 'x₁ = (7 + 5)/4 = 3,  x₂ = (7 − 5)/4 = 0,5.' },
+    ],
+    sampleResult: 'Ответ: x₁ = 3, x₂ = 0,5',
+  },
+  {
+    key: 'phys',
+    name: 'Физика',
+    badgeClass: 'subj-phys',
+    shortDesc: 'Механика, термодинамика, электричество и оптика на понятных примерах.',
+    formulaPreview: 'F = m · a   |   s = v₀t + at²/2',
+    grades: '9–11 кл.',
+    topics: ['Кинематика', 'Законы Ньютона', 'Закон Ома', 'Термодинамика', 'Оптика'],
+    tutorsCount: 2,
+    priceFrom: 4200,
+    sampleQuestion: 'Тело массой 4 кг ускоряется на 2,5 м/с². Найди силу.',
+    sampleSteps: [
+      { num: '01', text: 'Дано: m = 4 кг, a = 2,5 м/с². Найти: F.' },
+      { num: '02', text: 'Второй закон Ньютона: F = m · a.' },
+      { num: '03', text: 'F = 4 · 2,5 = 10 Н.' },
+    ],
+    sampleResult: 'Ответ: F = 10 Н',
+  },
+  {
+    key: 'chem',
+    name: 'Химия',
+    badgeClass: 'subj-chem',
+    shortDesc: 'Уравнения реакций, молярные расчёты, ОВР и органическая химия.',
+    formulaPreview: 'n = m / M   |   M(H₂O) = 18 г/моль',
+    grades: '9–11 кл.',
+    topics: ['Молярная масса', 'Растворы', 'ОВР', 'Кислоты и соли', 'Органика'],
+    tutorsCount: 1,
+    priceFrom: 3800,
+    sampleQuestion: 'Найди количество вещества в 36 г воды (H₂O).',
+    sampleSteps: [
+      { num: '01', text: 'M(H₂O) = 2·1 + 16 = 18 г/моль.' },
+      { num: '02', text: 'Формула: n = m / M.' },
+      { num: '03', text: 'n = 36 / 18 = 2 моль.' },
+    ],
+    sampleResult: 'Ответ: n = 2 моль',
+  },
+  {
+    key: 'cs',
+    name: 'Информатика',
+    badgeClass: 'subj-cs',
+    shortDesc: 'Python, алгоритмы, логика, SQL и решение практических задач.',
+    formulaPreview: 'for i in range(n): dp[i] = ...',
+    grades: '9–11 кл.',
+    topics: ['Python основы', 'Циклы и массивы', 'Системы счисления', 'Алгебра логики', 'SQL'],
+    tutorsCount: 2,
+    priceFrom: 4300,
+    sampleQuestion: 'Переведи число 25₁₀ в двоичную систему.',
+    sampleSteps: [
+      { num: '01', text: '25 = 16 + 8 + 1 = 2⁴ + 2³ + 2⁰.' },
+      { num: '02', text: 'Записываем разряды: 1·2⁴ + 1·2³ + 0·2² + 0·2¹ + 1·2⁰.' },
+      { num: '03', text: 'Читаем биты слева направо: 11001₂.' },
+    ],
+    sampleResult: 'Ответ: 11001₂',
+  },
+  {
+    key: 'eng',
+    name: 'Английский язык',
+    badgeClass: 'subj-eng',
+    shortDesc: 'Грамматика без страха ошибок, эссе, чтение и разговорная практика.',
+    formulaPreview: 'Present Perfect: have/has + V₃',
+    grades: '9–11 кл.',
+    topics: ['Времена', 'Conditionals', 'Speaking', 'Writing / Эссе', 'IELTS база'],
+    tutorsCount: 1,
+    priceFrom: 3800,
+    sampleQuestion: 'Чем отличается Past Simple от Present Perfect?',
+    sampleSteps: [
+      { num: '01', text: 'Past Simple: действие завершено в прошлом (yesterday, 2024).' },
+      { num: '02', text: 'Present Perfect: важен результат сейчас (already, just, yet).' },
+      { num: '03', text: 'I finished it yesterday vs. I have already finished it.' },
+    ],
+    sampleResult: 'Правило: есть связь с настоящим → Perfect',
+  },
+  {
+    key: 'rus',
+    name: 'Русский язык',
+    badgeClass: 'subj-rus',
+    shortDesc: 'Орфография, пунктуация, синтаксис и структура сильных сочинений.',
+    formulaPreview: 'Тезис → 2 аргумента → вывод',
+    grades: '9–11 кл.',
+    topics: ['Орфография', 'Пунктуация', 'СПП и БСП', 'Эссе и изложение', 'Стилистика'],
+    tutorsCount: 1,
+    priceFrom: 3500,
+    sampleQuestion: 'Как не терять баллы на запятых в СПП?',
+    sampleSteps: [
+      { num: '01', text: 'Выдели грамматические основы в предложении.' },
+      { num: '02', text: 'Найди подчинительный союз: что, если, когда, который.' },
+      { num: '03', text: 'Отдели придаточную часть запятыми с обеих сторон.' },
+    ],
+    sampleResult: 'Схема: [главное], (придаточное).',
+  },
+];
+
+export const SUBJECT_BADGE_MAP: Record<SubjectName, string> = SUBJECTS.reduce(
+  (acc, s) => {
+    acc[s.name] = s.badgeClass;
+    return acc;
+  },
+  {} as Record<SubjectName, string>,
+);
+
+export const SUBJECT_LIST: Array<'Все' | SubjectName> = [
+  'Все',
+  'Математика',
+  'Физика',
+  'Химия',
+  'Информатика',
+  'Английский язык',
+  'Русский язык',
+];
